@@ -14,3 +14,7 @@ Config/testthat/edition: 3
 Imports: 
     S7
 Config/roxygen2/version: 8.1.0
+Collate: 
+    'algebra.R'
+    'expressions.R'
+    'autodiff.R'
